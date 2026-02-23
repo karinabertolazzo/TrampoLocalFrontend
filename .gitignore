@@ -1,0 +1,93 @@
+# Dependências
+node_modules
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# Build outputs
+dist
+dist-ssr
+*.local
+
+# Arquivos de ambiente
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Cache
+.cache
+.temp
+.eslintcache
+*.tsbuildinfo
+.vite
+.npm
+
+# IDE / Editors
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea
+*.swo
+*.swp
+*.swn
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Testing
+coverage
+.nyc_output
+.react-email
+
+# Arquivos de sistema
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Arquivos de backup
+*.bak
+*.backup
+*.orig
+
+# Pastas específicas do projeto
+!.env.example
+!.vscode
+
+# macOS
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Arquivos de upload (se houver)
+public/uploads
+uploads
+
+
+
+# Storybook
+storybook-static
+
+# Sentry
+.sentryclirc
